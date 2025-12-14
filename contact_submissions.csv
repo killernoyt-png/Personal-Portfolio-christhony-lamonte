@@ -1,0 +1,5 @@
+<?php
+// view_submissions.php
+$submissions = file_get_contents('contact_submissions.txt');
+echo "<pre>" . htmlspecialchars($submissions) . "</pre>";
+?>
